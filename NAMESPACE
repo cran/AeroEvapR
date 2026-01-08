@@ -1,0 +1,5 @@
+export(aero_calc)
+importFrom(readxl, read_excel)
+importFrom(data.table, fread)
+importFrom(openxlsx, write.xlsx)
+importFrom("utils", "write.csv")

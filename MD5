@@ -1,0 +1,11 @@
+e64b5f101faf88f1a01f0807cdd3169c *DESCRIPTION
+0b2c5b65a46730fef41d677ad0c9f1b8 *NAMESPACE
+48cb2c544e7d68a9bf0ae845ef02e3fc *R/NewestCalculations_revised.R
+70fbcdfcdba0aee1b476fc6186d3e563 *build/vignette.rds
+4c35243ed54f5cfa29d82b0f1323676d *inst/doc/AeroEvapR_Tutorial.R
+f7868df545cf8e478a35bc55b713e490 *inst/doc/AeroEvapR_Tutorial.Rmd
+9318914cd97898c1cb6d612bd3056715 *inst/doc/AeroEvapR_Tutorial.html
+8921860bdb28741b46fa073c085f441a *inst/extdata/PadreBay_QAQC_2019_Sep_Oct.csv
+913304c2678e237b829dee9c69c45307 *inst/extdata/README.txt
+44279ba24a3f07003e72b7da4ff83923 *man/aero_calc.Rd
+f7868df545cf8e478a35bc55b713e490 *vignettes/AeroEvapR_Tutorial.Rmd

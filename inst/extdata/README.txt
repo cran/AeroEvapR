@@ -1,0 +1,1 @@
+Data from Bureau of Reclamation (2022) study titled In-Situ Monitoring of Reservoir Evaporation from Lake Powell. Associated report and report data can be found on Reclamation's RISE catalog: https://data.usbr.gov/catalog/6403 
